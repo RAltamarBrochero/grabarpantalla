@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cronómetro de Grabación</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #111;
+      color: white;
+      font-family: sans-serif;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    #cronometro {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      font-size: 24px;
+      background-color: #222;
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+
+    #mensaje {
+      font-size: 48px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="cronometro">60</div>
+  <div id="mensaje">EXITOS</div>
+
+  <script src="grabar.js"></script>
+</body>
+</html>
